@@ -1,0 +1,73 @@
+{
+	"info": {
+		"_postman_id": "9ebf4da2-7733-4863-8751-a7fe123470ac",
+		"name": "Day-30-todoApi",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "23861710"
+	},
+	"item": [
+		{
+			"name": "get tasks list",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "{{BASE_URL}}/tasks"
+			},
+			"response": []
+		},
+		{
+			"name": "create task",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "        {\r\n            \"taskName\": \"test 2\",\r\n            \"isDone\": false\r\n        }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{BASE_URL}}/tasks"
+			},
+			"response": []
+		},
+		{
+			"name": "delete task",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{BASE_URL}}/tasks/ad13"
+			},
+			"response": []
+		},
+		{
+			"name": "update task",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "        {\r\n            \"taskName\": \"test 279e111111111111111\"\r\n        }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{BASE_URL}}/tasks/79e1"
+			},
+			"response": []
+		}
+	]
+}
